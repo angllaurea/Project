@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "act1",
+    "slug": "act1",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "extra":{
+      "SupabaseUrl":"https://chgoralsjlbhnwzdomdn.supabase.co",
+      "SupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx2ZGFscmV0dWp6aGZpdXF2aHVxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTUwNTkyODgsImV4cCI6MjA3MDYzNTI4OH0.Ws29aQTz1amJ1mJlo_HKbBSRSEqB8Q8_vMfQ6Eb9c5A"
+    },
+
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
